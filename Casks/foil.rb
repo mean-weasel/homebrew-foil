@@ -1,8 +1,8 @@
 cask "foil" do
-  version "1.16.0"
-  sha256 "ee8b75e18201265e6395bce4c5053442b53acb6c81de31d6435c0c5c4e3a48c0"
+  version "1.16.1"
+  sha256 "91a702ac5ef01d33740d203b7a1011a9b116f836102768f19324c8ce2dd3b3b3"
 
-  url "https://github.com/usefoil/foil/releases/download/v1.16.0/Foil-1.16.0-macos.dmg"
+  url "https://github.com/usefoil/foil/releases/download/v1.16.1/Foil-1.16.1-macos.dmg"
   name "Foil"
   desc "Menu bar speech-to-text transcription with cloud and local providers"
   homepage "https://github.com/usefoil/foil"
